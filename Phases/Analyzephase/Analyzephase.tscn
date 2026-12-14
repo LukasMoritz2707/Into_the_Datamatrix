@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c2j66clc1mfhq"]
+
+[node name="Analyzephase" type="Node2D" unique_id=1617013470]
+
+[node name="AnalyzephaseControl" type="Control" parent="." unique_id=846132956]
+custom_minimum_size = Vector2(1152, 648)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="ColorRect" type="ColorRect" parent="AnalyzephaseControl" unique_id=1111160150]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

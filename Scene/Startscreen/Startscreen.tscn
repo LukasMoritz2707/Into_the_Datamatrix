@@ -1,0 +1,388 @@
+[gd_scene format=3 uid="uid://v8p8co7u1o3k"]
+
+[ext_resource type="Script" uid="uid://cot8ihn274d6o" path="res://Scene/Startscreen/startscreen.gd" id="1_3koy1"]
+[ext_resource type="Texture2D" uid="uid://boy28dwl4p4l1" path="res://Ressources/Background/GameBackground.png" id="2_w2nu6"]
+
+[node name="Node2D" type="Node2D" unique_id=221853490]
+script = ExtResource("1_3koy1")
+
+[node name="ColorRect" type="TextureRect" parent="." unique_id=84713759]
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_w2nu6")
+
+[node name="StartscreenControl" type="Control" parent="." unique_id=404988160]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1153.0
+offset_bottom = 647.0
+
+[node name="TitleLabel" type="Label" parent="StartscreenControl" unique_id=2033219165]
+layout_mode = 0
+offset_left = 384.0
+offset_top = 152.0
+offset_right = 768.0
+offset_bottom = 232.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 36
+text = "Into the Datamatrix"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StartscreenVContainer" type="VBoxContainer" parent="StartscreenControl" unique_id=1282351896]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 240.0
+offset_right = 827.0
+offset_bottom = 609.0
+
+[node name="StartGameButton" type="Button" parent="StartscreenControl/StartscreenVContainer" unique_id=1488679828]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Spiel erstellen"
+
+[node name="JoinButton" type="Button" parent="StartscreenControl/StartscreenVContainer" unique_id=1393142464]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Spiel beitreten"
+
+[node name="TutorialButton" type="Button" parent="StartscreenControl/StartscreenVContainer" unique_id=195762478]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Anleitung"
+
+[node name="QuitButton" type="Button" parent="StartscreenControl/StartscreenVContainer" unique_id=55097529]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Beenden"
+
+[node name="JoinGamePopup" type="Panel" parent="StartscreenControl" unique_id=1706699411]
+visible = false
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -150.0
+offset_right = 300.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="StartscreenControl/JoinGamePopup" unique_id=1411393968]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2592937, 0.2592937, 0.2592937, 1)
+
+[node name="PopupVBoxContainer" type="VBoxContainer" parent="StartscreenControl/JoinGamePopup" unique_id=1923398754]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="PopupGameJoinGameButton" type="Button" parent="StartscreenControl/JoinGamePopup/PopupVBoxContainer" unique_id=1383730384]
+layout_mode = 2
+text = "Spiel beitreten"
+
+[node name="PopupGridContainer" type="GridContainer" parent="StartscreenControl/JoinGamePopup" unique_id=1337249612]
+custom_minimum_size = Vector2(300, 0)
+custom_maximum_size = Vector2(400, -1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -37.0
+offset_right = 150.0
+offset_bottom = 37.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 2
+
+[node name="PopupPortLabel" type="Label" parent="StartscreenControl/JoinGamePopup/PopupGridContainer" unique_id=1402892936]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Port: "
+horizontal_alignment = 1
+
+[node name="PopupPortTextEdit" type="TextEdit" parent="StartscreenControl/JoinGamePopup/PopupGridContainer" unique_id=561203805]
+layout_mode = 2
+size_flags_horizontal = 3
+editable = false
+scroll_fit_content_height = true
+
+[node name="PopupGameCodeLabel" type="Label" parent="StartscreenControl/JoinGamePopup/PopupGridContainer" unique_id=3784193]
+layout_mode = 2
+text = "Game Code:"
+horizontal_alignment = 1
+
+[node name="PopupGameCodeTextEdit" type="TextEdit" parent="StartscreenControl/JoinGamePopup/PopupGridContainer" unique_id=414844728]
+layout_mode = 2
+scroll_fit_content_height = true
+
+[node name="JoinGameExitButton" type="Button" parent="StartscreenControl/JoinGamePopup" unique_id=1997660714]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -18.0
+offset_bottom = 31.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "X"
+
+[node name="StartGamePopup" type="Panel" parent="StartscreenControl" unique_id=1226850819]
+visible = false
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -150.0
+offset_right = 300.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="StartscreenControl/StartGamePopup" unique_id=677424661]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2592937, 0.2592937, 0.2592937, 1)
+
+[node name="PopupVBoxContainer" type="VBoxContainer" parent="StartscreenControl/StartGamePopup" unique_id=1314937529]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -115.0
+offset_top = -29.0
+offset_right = 115.0
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PopupPlayersJointLabel" type="Label" parent="StartscreenControl/StartGamePopup/PopupVBoxContainer" unique_id=1034030922]
+layout_mode = 2
+text = "Spieler x/y beigetreten"
+horizontal_alignment = 1
+
+[node name="PopupStartGameButton" type="Button" parent="StartscreenControl/StartGamePopup/PopupVBoxContainer" unique_id=493481251]
+layout_mode = 2
+disabled = true
+text = "Spiel starten"
+
+[node name="StartGameExitButton" type="Button" parent="StartscreenControl/StartGamePopup" unique_id=99880956]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -18.0
+offset_bottom = 31.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "X"
+
+[node name="StartServerPopup" type="Panel" parent="StartscreenControl" unique_id=1831696430]
+visible = false
+custom_minimum_size = Vector2(600, 300)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -150.0
+offset_right = 300.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="StartscreenControl/StartServerPopup" unique_id=1848209160]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2592937, 0.2592937, 0.2592937, 1)
+
+[node name="PopupVBoxContainer" type="VBoxContainer" parent="StartscreenControl/StartServerPopup" unique_id=1128228739]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="PopupStartServerButton" type="Button" parent="StartscreenControl/StartServerPopup/PopupVBoxContainer" unique_id=1290687]
+layout_mode = 2
+text = "Spiel erstellen"
+
+[node name="PopupGridController" type="GridContainer" parent="StartscreenControl/StartServerPopup" unique_id=2005549923]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -246.0
+offset_top = -105.0
+offset_right = 246.0
+offset_bottom = 105.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 2
+
+[node name="PopupGameCodeLabel" type="Label" parent="StartscreenControl/StartServerPopup/PopupGridController" unique_id=1044979444]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+text = "Spielcode: "
+horizontal_alignment = 1
+
+[node name="PopupGameCodeTextEdit" type="TextEdit" parent="StartscreenControl/StartServerPopup/PopupGridController" unique_id=341580221]
+layout_mode = 2
+size_flags_horizontal = 3
+editable = false
+scroll_fit_content_height = true
+
+[node name="PopupNumberPlayersLabel" type="Label" parent="StartscreenControl/StartServerPopup/PopupGridController" unique_id=2008308008]
+layout_mode = 2
+text = "Anzahl Spieler: "
+horizontal_alignment = 1
+
+[node name="PopupNumberPlayersSpinBox" type="SpinBox" parent="StartscreenControl/StartServerPopup/PopupGridController" unique_id=1004715975]
+layout_mode = 2
+min_value = 2.0
+max_value = 4.0
+value = 2.0
+
+[node name="PopupStartcapitalLabel" type="Label" parent="StartscreenControl/StartServerPopup/PopupGridController" unique_id=195573274]
+layout_mode = 2
+text = "Startkapital:"
+horizontal_alignment = 1
+
+[node name="PopupStartcapitalSpinBox" type="SpinBox" parent="StartscreenControl/StartServerPopup/PopupGridController" unique_id=558468266]
+layout_mode = 2
+min_value = 10000.0
+max_value = 50000.0
+step = 500.0
+value = 22500.0
+
+[node name="PopupPortLabel" type="Label" parent="StartscreenControl/StartServerPopup/PopupGridController" unique_id=9922357]
+layout_mode = 2
+text = "Port:"
+horizontal_alignment = 1
+
+[node name="PopupPortTextEdit" type="TextEdit" parent="StartscreenControl/StartServerPopup/PopupGridController" unique_id=616535891]
+layout_mode = 2
+editable = false
+scroll_fit_content_height = true
+
+[node name="StartServerExitButton" type="Button" parent="StartscreenControl/StartServerPopup" unique_id=215374175]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -18.0
+offset_bottom = 31.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "X"
+
+[node name="ConnectionRefusedPopup" type="Popup" parent="StartscreenControl" unique_id=1299899830]
+oversampling_override = 1.0
+initial_position = 2
+size = Vector2i(600, 300)
+
+[node name="ConnectionRefusedVBoxContainer" type="VBoxContainer" parent="StartscreenControl/ConnectionRefusedPopup" unique_id=1771612923]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -245.5
+offset_top = -35.5
+offset_right = 245.5
+offset_bottom = 35.5
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="ConnectionRefusedLabel" type="Label" parent="StartscreenControl/ConnectionRefusedPopup/ConnectionRefusedVBoxContainer" unique_id=1204179216]
+layout_mode = 2
+offset_transform_position = Vector2(0, 100)
+theme_override_font_sizes/font_size = 26
+text = "Verbindung mit Server fehlgeschlagen! "
+horizontal_alignment = 1
+
+[node name="ConnectionRefusedButton" type="Button" parent="StartscreenControl/ConnectionRefusedPopup/ConnectionRefusedVBoxContainer" unique_id=566629105]
+layout_mode = 2
+text = "Zurück"
+
+[node name="ConnectionSuccesfullPanel" type="Panel" parent="StartscreenControl" unique_id=23610158]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="StartscreenControl/ConnectionSuccesfullPanel" unique_id=689179536]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 1)
+
+[node name="ConnectionSuccesfullLabel" type="Label" parent="StartscreenControl/ConnectionSuccesfullPanel" unique_id=1118023286]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 27
+text = "Verbindung erfolgreich hergestellt. Warten auf Host..."
+
+[connection signal="pressed" from="StartscreenControl/StartscreenVContainer/StartGameButton" to="." method="_on_start_game_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartscreenVContainer/StartGameButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartscreenVContainer/JoinButton" to="." method="_on_join_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartscreenVContainer/TutorialButton" to="." method="_on_tutorial_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartscreenVContainer/TutorialButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartscreenVContainer/QuitButton" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/JoinGamePopup/PopupVBoxContainer/PopupGameJoinGameButton" to="." method="_on_popup_game_join_game_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/JoinGamePopup/JoinGameExitButton" to="." method="_on_join_game_exit_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/JoinGamePopup/JoinGameExitButton" to="." method="_on_popup_exit_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartGamePopup/PopupVBoxContainer/PopupStartGameButton" to="." method="_on_popup_start_game_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartGamePopup/StartGameExitButton" to="." method="_on_start_game_exit_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartServerPopup/PopupVBoxContainer/PopupStartServerButton" to="." method="_on_popup_start_server_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartServerPopup/StartServerExitButton" to="." method="_on_start_server_exit_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/ConnectionRefusedPopup/ConnectionRefusedVBoxContainer/ConnectionRefusedButton" to="." method="_on_connection_refused_button_pressed"]
