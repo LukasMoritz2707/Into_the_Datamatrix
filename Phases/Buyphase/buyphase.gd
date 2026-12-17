@@ -2,13 +2,14 @@ extends Node2D
 
 const CONTRACT_CARD_SCENE: PackedScene = preload("res://Tools/ContractCard.tscn")
 var NUMBER_PLAYERS = 3
-var PERSONS_PER_CARD = 3
+var ROUNDCOUNTER = 0
 
-func fill_ContractCard_HBox(PERSONS: Array[Person]):
-	generate_Card(CardClass.CardType.CONTRACT_CARD, PERSONS)
+var DATACARD_STACK: Array[DataCards] = []
+
+func fill_ContractCard_HBox(CARD: DataCards):
+	generate_Card(CardClass.CardType.CONTRACT_CARD, CARD.persons)
 	
 func generate_Card(CARD_TYPE: CardClass.CardType, PERSONS: Array[Person]) -> void:
-
 	if CARD_TYPE == CardClass.CardType.DATA_CARD:
 		pass
 	elif CARD_TYPE == CardClass.CardType.CONTRACT_CARD:
@@ -19,14 +20,33 @@ func generate_Card(CARD_TYPE: CardClass.CardType, PERSONS: Array[Person]) -> voi
 		pass
 
 func _ready() -> void:
-	var personArray = load_person_data()
-	var CardPerson: Array[Person] = []
+	ROUNDCOUNTER += 1
+	if ROUNDCOUNTER == 1:
+		load_dataCards()
+	
 	for j in range(NUMBER_PLAYERS):
-		for i in range(PERSONS_PER_CARD):
-			CardPerson.append(personArray.pop_front())
-		fill_ContractCard_HBox(CardPerson)
-		CardPerson.clear()
+		fill_ContractCard_HBox(DATACARD_STACK.pop_front())
 		
+func load_dataCards() -> void:
+	var dataCards: Array[DataCards] = []
+	var dir = DirAccess.open("res://Cards/DataCards")
+	
+	if dir == null:
+		push_error("Cannot open dir %s" % dir)
+		
+	dir.list_dir_begin()
+	var fileName = dir.get_next()
+	
+	while fileName != "":
+		if not dir.current_is_dir() and fileName.ends_with(".tres"):
+			var card = load("res://Cards/DataCards/" + fileName) as DataCards
+			if card != null:
+				DATACARD_STACK.append(card)
+				
+		fileName = dir.get_next()
+		
+	dir.list_dir_end()
+	DATACARD_STACK.shuffle()
 
 func load_person_data() -> Array[Person]:
 	var persons: Array[Person] = []
