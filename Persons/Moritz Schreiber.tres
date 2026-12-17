@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://dfp54wqjfv4lo"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_1td2v"]
+
+[resource]
+script = ExtResource("1_1td2v")
+name = "Moritz Schreiber"
+userName_Kartei = "BremenHyper"
+mailMailmon = "Hiro@"
+lastBuy = "Urlaub unter 100"
+health = "gesund"
+income = 11000
+jobStatus = "arbeitend"
+sexualOrientation = "hetero"
+age = 16
+sex = "männlich"
+hobby = "Joggen"
+partner_Kartei = "Fashion"
+relationshipStatus = "verheiratet"
+religion = "muslimisch"
+lastCharge = "Finanzbetrug"

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://blnk31sve6o01"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_vuirk"]
+
+[resource]
+script = ExtResource("1_vuirk")
+name = "Tanja Nagel"
+userName_Kartei = "Digitesnt"
+mailMailmon = "Digitesnt@"
+lastBuy = "Auto über 15000"
+health = "gesund"
+income = 5000
+jobStatus = "arbeitend"
+sexualOrientation = "homo"
+age = 33
+sex = "weiblich"
+hobby = "Bogenschießen"
+partner_Kartei = "BitSosa"
+relationshipStatus = "verheiratet"
+religion = "muslimisch"

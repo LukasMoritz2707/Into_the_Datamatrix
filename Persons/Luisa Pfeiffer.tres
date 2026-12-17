@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://c7rveua4kyx7r"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_6v5n3"]
+
+[resource]
+script = ExtResource("1_6v5n3")
+name = "Luisa Pfeiffer"
+userName_Kartei = "Crunkey"
+mailMailmon = "PizzaCrunky@"
+lastBuy = "Auto über 15000"
+health = "unfruchtbar"
+income = 20
+jobStatus = "arbeitssuchend"
+sexualOrientation = "hetero"
+age = 23
+sex = "männlich"
+hobby = "Fussball"
+partner_Kartei = "BigChrome"
+relationshipStatus = "verheiratet"
+religion = "christlich"
+lastCharge = "Heiratsschwindel"

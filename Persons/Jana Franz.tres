@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://dvgkcymahvh3y"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_dcq1o"]
+
+[resource]
+script = ExtResource("1_dcq1o")
+name = "Jana Franz"
+userName_Kartei = "Dasielaco"
+mailMailmon = "FranzDasielaco@"
+lastBuy = "Auto über 15000"
+health = "Diabetes"
+income = 5000
+jobStatus = "arbeitssuchend"
+sexualOrientation = "hetero"
+age = 17
+sex = "weiblich"
+hobby = "Bogenschießen"
+partner_Kartei = "FreakPuppy"
+relationshipStatus = "ledig"
+religion = "muslimisch"
+lastCharge = "Heiratsschwindel"

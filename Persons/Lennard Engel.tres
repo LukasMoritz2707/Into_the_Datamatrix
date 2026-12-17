@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://b12cyr4088wad"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_2ov0p"]
+
+[resource]
+script = ExtResource("1_2ov0p")
+name = "Lennard Engel"
+userName_Kartei = "DortAcarik"
+mailMailmon = "EngelAcarikom@"
+lastBuy = "Urlaub unter 100"
+health = "Arthrose"
+income = 5000
+jobStatus = "arbeitend"
+sexualOrientation = "homo"
+age = 31
+sex = "männlich"
+hobby = "Bogenschießen"
+partner_Kartei = "Althor"
+relationshipStatus = "verheiratet"
+religion = "christlich"
+lastCharge = "Betrunken im Verkehr"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://cidrrpn0t2kkg"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_mmlsc"]
+
+[resource]
+script = ExtResource("1_mmlsc")
+name = "Alice Ernst"
+userName_Kartei = "BigAngel"
+mailMailmon = "BigAngel@"
+lastBuy = "Kreuzfahrturlaub"
+health = "Diabetes"
+income = 15000
+jobStatus = "arbeitend"
+sexualOrientation = "hetero"
+age = 15
+sex = "weiblich"
+hobby = "Bogenschießen"
+partner_Kartei = "Digitesnt"
+relationshipStatus = "in Beziehung"
+religion = "muslimisch"
+lastCharge = "Finanzbetrug"

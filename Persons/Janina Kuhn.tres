@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://crrnhs3wclms6"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_2xhfi"]
+
+[resource]
+script = ExtResource("1_2xhfi")
+name = "Janina Kuhn"
+userName_Kartei = "BitSosa"
+mailMailmon = "CastleITSosa@"
+lastBuy = "Urlaub unter 100"
+health = "gesund"
+income = 9000
+jobStatus = "arbeitslos"
+sexualOrientation = "homo"
+age = 23
+sex = "weiblich"
+hobby = "Fussball"
+partner_Kartei = "BigAngel"
+relationshipStatus = "in Beziehung"
+religion = "nicht religiös"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://dum70t815i4ip"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_rt88k"]
+
+[resource]
+script = ExtResource("1_rt88k")
+name = "Gabriel Koch"
+userName_Kartei = "BigBozPac"
+mailMailmon = "BigBozPac@"
+lastBuy = "Urlaub unter 100"
+health = "gesund"
+income = 19000
+jobStatus = "arbeitssuchend"
+sexualOrientation = "hetero"
+age = 28
+sex = "männlich"
+hobby = "Fussball"
+partner_Kartei = "BigEnrinncore"
+relationshipStatus = "verheiratet"
+religion = "nicht religiös"
+lastCharge = "Heiratsschwindel"

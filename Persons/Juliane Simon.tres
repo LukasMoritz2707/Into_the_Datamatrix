@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://cfvgwsu45qftu"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_0lk7h"]
+
+[resource]
+script = ExtResource("1_0lk7h")
+name = "Juliane Simon"
+userName_Kartei = "Roach"
+mailMailmon = "Roach@"
+lastBuy = "Auto über 15000"
+health = "HIV"
+income = 10000
+jobStatus = "arbeitslos"
+sexualOrientation = "hetero"
+age = 28
+sex = "weiblich"
+hobby = "Reiten"
+partner_Kartei = "BigChrome"
+relationshipStatus = "verheiratet"
+religion = "nicht religiös"
+lastCharge = "Heiratsschwindel"

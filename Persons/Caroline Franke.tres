@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://ciko1h16mhkgo"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_ulbd8"]
+
+[resource]
+script = ExtResource("1_ulbd8")
+name = "Caroline Franke"
+userName_Kartei = "Carolini"
+mailMailmon = "CaroKIKreation@"
+lastBuy = "Urlaub unter 100"
+health = "HIV"
+income = 5000
+jobStatus = "arbeitssuchend"
+sexualOrientation = "hetero"
+age = 38
+sex = "weiblich"
+hobby = "Joggen"
+partner_Kartei = "Frownbear"
+relationshipStatus = "ledig"
+religion = "nicht religiös"
+lastCharge = "Heiratsschwindel"

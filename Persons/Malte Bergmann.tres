@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://4i728ks7p674"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_4jwrl"]
+
+[resource]
+script = ExtResource("1_4jwrl")
+name = "Malte Bergmann"
+userName_Kartei = "BigErinncore"
+mailMailmon = "BigErinncore@"
+lastBuy = "Urlaub über 1000"
+health = "gesund"
+jobStatus = "arbeitslos"
+sexualOrientation = "hetero"
+age = 41
+sex = "weiblich"
+hobby = "Joggen"
+partner_Kartei = "BigBozPac"
+relationshipStatus = "verheiratet"
+religion = "christlich"
+lastCharge = "Drogenbesitz"

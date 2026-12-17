@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://fdi5s1ygf0mu"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_yt72q"]
+
+[resource]
+script = ExtResource("1_yt72q")
+name = "Hannes Seidel"
+userName_Kartei = "Girlpowerig"
+mailMailmon = "SeidelArniumfi@"
+lastBuy = "Urlaub unter 100"
+health = "Diabetes"
+income = 16000
+jobStatus = "arbeitssuchend"
+sexualOrientation = "homo"
+age = 29
+sex = "männlich"
+hobby = "Reiten"
+partner_Kartei = "BigBoost"
+relationshipStatus = "ledig"
+religion = "muslimisch"
+lastCharge = "Drogenbesitz"

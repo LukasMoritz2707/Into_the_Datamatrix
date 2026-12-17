@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://dqohgfx6rvyqc"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_tbog5"]
+
+[resource]
+script = ExtResource("1_tbog5")
+name = "Ilias Hermann"
+userName_Kartei = "FreakPuppy"
+mailMailmon = "FreakPuppy@"
+lastBuy = "Urlaub unter 100"
+health = "Arthrose"
+jobStatus = "arbeitslos"
+sexualOrientation = "hetero"
+age = 35
+sex = "männlich"
+hobby = "Fussball"
+partner_Kartei = "Dasielaco"
+relationshipStatus = "ledig"
+religion = "wiccan"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://dwj0wu7ttmbck"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_1dcvj"]
+
+[resource]
+script = ExtResource("1_1dcvj")
+name = "Linus Frank"
+userName_Kartei = "BigChrome"
+mailMailmon = "BigChrome@"
+lastBuy = "Auto über 15000"
+health = "Asthma"
+income = 6000
+jobStatus = "arbeitend"
+sexualOrientation = "hetero"
+age = 35
+sex = "männlich"
+hobby = "Fussball"
+partner_Kartei = "Roach"
+relationshipStatus = "verheiratet"
+religion = "spirituell"
+lastCharge = "Volksverhetzung"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://rdrhg6d48vkx"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_aj77y"]
+
+[resource]
+script = ExtResource("1_aj77y")
+name = "Jonas Brandt"
+userName_Kartei = "Powergirl123"
+mailMailmon = "Bristecon@"
+lastBuy = "Urlaub über 1000"
+health = "Diabetes"
+income = 10000
+jobStatus = "arbeitssuchend"
+sexualOrientation = "hetero"
+age = 16
+sex = "männlich"
+hobby = "Reiten"
+partner_Kartei = "Feature"
+relationshipStatus = "ledig"
+religion = "christlich"
+lastCharge = "Drogenbesitz"

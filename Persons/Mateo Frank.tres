@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://dpslqtbe7qh4r"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_d33xu"]
+
+[resource]
+script = ExtResource("1_d33xu")
+name = "Mateo Frank"
+userName_Kartei = "Fetortalk"
+mailMailmon = "NeubulachFetor@"
+lastBuy = "Möbel"
+health = "Arthrose"
+income = 2000
+jobStatus = "arbeitssuchend"
+sexualOrientation = "hetero"
+age = 64
+sex = "männlich"
+hobby = "Fussball"
+partner_Kartei = "CentThug"
+relationshipStatus = "ledig"
+religion = "nicht religiös"

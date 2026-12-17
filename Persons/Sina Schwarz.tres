@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://cgmo7qw575r3g"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_pp32u"]
+
+[resource]
+script = ExtResource("1_pp32u")
+name = "Sina Schwarz"
+userName_Kartei = "CentThug"
+mailMailmon = "SchwarzCentThug@"
+lastBuy = "Urlaub über 1000"
+health = "Diabetes"
+income = 20
+jobStatus = "arbeitslos"
+sexualOrientation = "bi"
+age = 32
+sex = "weiblich"
+hobby = "Reiten"
+partner_Kartei = "Fetortalk"
+relationshipStatus = "ledig"
+religion = "muslimisch"

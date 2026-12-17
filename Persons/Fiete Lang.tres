@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://gr5rfcyecntq"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_6andh"]
+
+[resource]
+script = ExtResource("1_6andh")
+name = "Fiete Lang"
+userName_Kartei = "BigNuormo"
+mailMailmon = "Babytech@"
+lastBuy = "Urlaub über 1000"
+health = "Diabetes"
+income = 100
+jobStatus = "arbeitslos"
+sexualOrientation = "hetero"
+age = 13
+sex = "männlich"
+hobby = "Fussball"
+relationshipStatus = "ledig"
+religion = "nicht religiös"
+lastCharge = "Betrunken im Verkehr"

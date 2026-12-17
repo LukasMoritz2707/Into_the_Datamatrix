@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://btfs4lmrhf8if"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_2gcgh"]
+
+[resource]
+script = ExtResource("1_2gcgh")
+name = "Florence Schreiber"
+userName_Kartei = "BigAlta"
+mailMailmon = "BigSchreiberAlta@"
+lastBuy = "Auto über 15000"
+health = "Diabetes"
+income = 12000
+jobStatus = "arbeitend"
+sexualOrientation = "bi"
+age = 31
+sex = "weiblich"
+hobby = "Reiten"
+partner_Kartei = "BremenHyper"
+relationshipStatus = "in Beziehung"
+religion = "nicht religiös"
+lastCharge = "Finanzbetrug"

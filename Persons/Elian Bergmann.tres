@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Person" format=3 uid="uid://drc6y7hxudxpg"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_isb2h"]
+
+[resource]
+script = ExtResource("1_isb2h")
+name = "Elian Bergmann"
+userName_Kartei = "Althor"
+mailMailmon = "ElianAlthor@"
+lastBuy = "Pferd über 8000"
+health = "Diabetes"
+jobStatus = "arbeitslos"
+sexualOrientation = "homo"
+age = 26
+sex = "männlich"
+hobby = "Fussball"
+partner_Kartei = "DortmundAcarikom"
+relationshipStatus = "verheiratet"
+religion = "christlich"
+lastCharge = "Finanzbetrug"

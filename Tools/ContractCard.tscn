@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://755mdmpckasn"]
+
+[ext_resource type="Script" uid="uid://ct7edd7ngy3ui" path="res://Tools/contract_card.gd" id="1_ol8ca"]
+
+[node name="ContractCardPanelContainer" type="PanelContainer" unique_id=610944107]
+custom_minimum_size = Vector2(350, 200)
+custom_maximum_size = Vector2(-1, 250)
+offset_right = 320.0
+offset_bottom = 160.0
+script = ExtResource("1_ol8ca")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1075355289]
+layout_mode = 2
+color = Color(0, 0, 0, 1)
+
+[node name="GridContainer" type="GridContainer" parent="ColorRect" unique_id=1880286500]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 72.0
+offset_right = 312.0
+offset_bottom = 160.0
+columns = 4
+
+[node name="InformationOneLabel" type="Label" parent="ColorRect/GridContainer" unique_id=1961084223]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "Name"
+
+[node name="InformationTwoLabel" type="Label" parent="ColorRect/GridContainer" unique_id=130062786]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "Name"
+
+[node name="InformationThreeLabel" type="Label" parent="ColorRect/GridContainer" unique_id=1149171949]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "Name"
+
+[node name="InformationFourLabel" type="Label" parent="ColorRect/GridContainer" unique_id=85076047]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "Name"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="ColorRect" unique_id=738106260]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 40.0
+offset_right = 184.0
+offset_bottom = 64.0
+
+[node name="CostNameLabel" type="Label" parent="ColorRect/HBoxContainer2" unique_id=839632565]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Kosten: "
+
+[node name="CostLabel" type="Label" parent="ColorRect/HBoxContainer2" unique_id=1156354842]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "1223"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ColorRect" unique_id=140632286]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 184.0
+offset_bottom = 32.0
+
+[node name="DatabrokerLabel" type="Label" parent="ColorRect/HBoxContainer" unique_id=1815688373]
+layout_mode = 2
+text = "Databroker"
+
+[node name="DatabrokerTexture" type="TextureRect" parent="ColorRect/HBoxContainer" unique_id=1328929666]
+layout_mode = 2
