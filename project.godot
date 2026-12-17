@@ -11,9 +11,19 @@ config_version=5
 [application]
 
 config/name="Into the Datamatrix"
-run/main_scene="uid://v8p8co7u1o3k"
+run/main_scene="uid://3ftk53a206py"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/gdUnit4/plugin.cfg")
 
 [physics]
 

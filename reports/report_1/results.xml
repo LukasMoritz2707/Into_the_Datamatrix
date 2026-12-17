@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites id="2026-12-16" name="report_1" tests="3" failures="0" skipped="0" flaky="0" time="0.000">
+	<testsuite id="0" name="DataCardsTestCases" package="TestCases" timestamp="2026-12-16T17:54:12" hostname="localhost" tests="3" failures="0" errors="0" skipped="0" flaky="0" time="0.064">
+		<testcase name="test_Datacard_Brokername" classname="DataCardsTestCases" time="0.010">
+		</testcase>
+		<testcase name="test_Datacard_FieldnameFunktion" classname="DataCardsTestCases" time="0.009">
+		</testcase>
+		<testcase name="test_Datacard_Person" classname="DataCardsTestCases" time="0.010">
+		</testcase>
+	</testsuite>
+</testsuites>

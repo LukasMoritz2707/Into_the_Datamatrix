@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b3fsqbo6u0mxt"
+
+[deps]
+
+files=["res://Ressources/CSV_Files/DataCards.databroker.translation", "res://Ressources/CSV_Files/DataCards.cost.translation", "res://Ressources/CSV_Files/DataCards.identifierOne.translation", "res://Ressources/CSV_Files/DataCards.identifierTwo.translation", "res://Ressources/CSV_Files/DataCards.informationTypeOne.translation", "res://Ressources/CSV_Files/DataCards.informationStringOne.translation", "res://Ressources/CSV_Files/DataCards.informationTypeTwo.translation", "res://Ressources/CSV_Files/DataCards.informationStringTwo.translation"]
+
+source_file="res://Ressources/CSV_Files/DataCards.csv"
+dest_files=["res://Ressources/CSV_Files/DataCards.databroker.translation", "res://Ressources/CSV_Files/DataCards.cost.translation", "res://Ressources/CSV_Files/DataCards.identifierOne.translation", "res://Ressources/CSV_Files/DataCards.identifierTwo.translation", "res://Ressources/CSV_Files/DataCards.informationTypeOne.translation", "res://Ressources/CSV_Files/DataCards.informationStringOne.translation", "res://Ressources/CSV_Files/DataCards.informationTypeTwo.translation", "res://Ressources/CSV_Files/DataCards.informationStringTwo.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

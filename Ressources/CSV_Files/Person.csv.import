@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dhppngwk0ekcs"
+
+[deps]
+
+files=["res://Ressources/CSV_Files/Person.UserNameKartei.translation", "res://Ressources/CSV_Files/Person.Email.translation", "res://Ressources/CSV_Files/Person.Letzter Einkauf.translation", "res://Ressources/CSV_Files/Person.Health.translation", "res://Ressources/CSV_Files/Person.Einkommen.translation", "res://Ressources/CSV_Files/Person.Job.translation", "res://Ressources/CSV_Files/Person.Sexuelle Orientierung.translation", "res://Ressources/CSV_Files/Person.Alter.translation", "res://Ressources/CSV_Files/Person.Geschlecht.translation", "res://Ressources/CSV_Files/Person.Hobby.translation", "res://Ressources/CSV_Files/Person.Partner.translation", "res://Ressources/CSV_Files/Person.Beziehungsstatus.translation", "res://Ressources/CSV_Files/Person.Religion.translation", "res://Ressources/CSV_Files/Person.Letzte Anklage.translation"]
+
+source_file="res://Ressources/CSV_Files/Person.csv"
+dest_files=["res://Ressources/CSV_Files/Person.UserNameKartei.translation", "res://Ressources/CSV_Files/Person.Email.translation", "res://Ressources/CSV_Files/Person.Letzter Einkauf.translation", "res://Ressources/CSV_Files/Person.Health.translation", "res://Ressources/CSV_Files/Person.Einkommen.translation", "res://Ressources/CSV_Files/Person.Job.translation", "res://Ressources/CSV_Files/Person.Sexuelle Orientierung.translation", "res://Ressources/CSV_Files/Person.Alter.translation", "res://Ressources/CSV_Files/Person.Geschlecht.translation", "res://Ressources/CSV_Files/Person.Hobby.translation", "res://Ressources/CSV_Files/Person.Partner.translation", "res://Ressources/CSV_Files/Person.Beziehungsstatus.translation", "res://Ressources/CSV_Files/Person.Religion.translation", "res://Ressources/CSV_Files/Person.Letzte Anklage.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
