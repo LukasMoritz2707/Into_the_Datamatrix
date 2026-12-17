@@ -1,17 +1,23 @@
 [gd_scene format=3 uid="uid://3ftk53a206py"]
 
 [ext_resource type="Texture2D" uid="uid://boy28dwl4p4l1" path="res://Ressources/Background/GameBackground.png" id="1_nhwuh"]
+[ext_resource type="Script" uid="uid://bqont8vdhyy4u" path="res://Phases/Buyphase/buyphase.gd" id="1_t3je6"]
 
 [node name="Buyphase" type="Node2D" unique_id=1452526138]
+script = ExtResource("1_t3je6")
 
 [node name="BuyphaseControl" type="Control" parent="." unique_id=432251745]
-custom_minimum_size = Vector2(1152, 648)
+custom_minimum_size = Vector2(1280, 720)
+propagate_maximum_size = true
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 1280.0
+offset_bottom = 720.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
 
 [node name="BuyphaseColorRect" type="TextureRect" parent="BuyphaseControl" unique_id=1680054548]
+propagate_maximum_size = true
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -19,3 +25,38 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_nhwuh")
+
+[node name="ContractCardHBoxContainer" type="HBoxContainer" parent="BuyphaseControl/BuyphaseColorRect" unique_id=849801292]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 64.0
+offset_right = 1216.0
+offset_bottom = 360.0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="ButtonVBoxContainer" type="VBoxContainer" parent="BuyphaseControl/BuyphaseColorRect" unique_id=885973431]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 360.0
+offset_right = 240.0
+offset_bottom = 680.0
+theme_override_constants/separation = 12
+
+[node name="Button" type="Button" parent="BuyphaseControl/BuyphaseColorRect/ButtonVBoxContainer" unique_id=1866426044]
+layout_mode = 2
+text = "Handel"
+
+[node name="Button2" type="Button" parent="BuyphaseControl/BuyphaseColorRect/ButtonVBoxContainer" unique_id=1023527869]
+layout_mode = 2
+text = "Firmenaktionen
+"
+
+[node name="DataCardHBoxContainer" type="HBoxContainer" parent="BuyphaseControl/BuyphaseColorRect" unique_id=1483573524]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 368.0
+offset_right = 1216.0
+offset_bottom = 680.0
+theme_override_constants/separation = 20
+alignment = 1
