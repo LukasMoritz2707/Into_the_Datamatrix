@@ -6,10 +6,10 @@ uid="uid://b3fsqbo6u0mxt"
 
 [deps]
 
-files=["res://Ressources/CSV_Files/DataCards.databroker.translation", "res://Ressources/CSV_Files/DataCards.cost.translation", "res://Ressources/CSV_Files/DataCards.identifierOne.translation", "res://Ressources/CSV_Files/DataCards.identifierTwo.translation", "res://Ressources/CSV_Files/DataCards.informationTypeOne.translation", "res://Ressources/CSV_Files/DataCards.informationStringOne.translation", "res://Ressources/CSV_Files/DataCards.informationTypeTwo.translation", "res://Ressources/CSV_Files/DataCards.informationStringTwo.translation"]
+files=["res://Ressources/CSV_Files/DataCards. DATABROKER.translation", "res://Ressources/CSV_Files/DataCards. COST.translation", "res://Ressources/CSV_Files/DataCards. PERSONS.translation"]
 
 source_file="res://Ressources/CSV_Files/DataCards.csv"
-dest_files=["res://Ressources/CSV_Files/DataCards.databroker.translation", "res://Ressources/CSV_Files/DataCards.cost.translation", "res://Ressources/CSV_Files/DataCards.identifierOne.translation", "res://Ressources/CSV_Files/DataCards.identifierTwo.translation", "res://Ressources/CSV_Files/DataCards.informationTypeOne.translation", "res://Ressources/CSV_Files/DataCards.informationStringOne.translation", "res://Ressources/CSV_Files/DataCards.informationTypeTwo.translation", "res://Ressources/CSV_Files/DataCards.informationStringTwo.translation"]
+dest_files=["res://Ressources/CSV_Files/DataCards. DATABROKER.translation", "res://Ressources/CSV_Files/DataCards. COST.translation", "res://Ressources/CSV_Files/DataCards. PERSONS.translation"]
 
 [params]
 

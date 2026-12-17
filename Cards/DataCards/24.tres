@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DataCards" format=3 uid="uid://c7iskio674ww6"]
+
+[ext_resource type="Script" uid="uid://dot4b2144wwd2" path="res://Persons/Person.gd" id="1_akgjl"]
+[ext_resource type="Resource" uid="uid://blnk31sve6o01" path="res://Persons/Tanja Nagel.tres" id="2_gn8rs"]
+[ext_resource type="Script" uid="uid://bahs22vb534gu" path="res://Tools/DataCards.gd" id="2_sapje"]
+[ext_resource type="Resource" uid="uid://fdi5s1ygf0mu" path="res://Persons/Hannes Seidel.tres" id="3_oltar"]
+[ext_resource type="Resource" uid="uid://gr5rfcyecntq" path="res://Persons/Fiete Lang.tres" id="4_nglkp"]
+
+[resource]
+script = ExtResource("2_sapje")
+id = 24
+cost = 2000
+persons = Array[ExtResource("1_akgjl")]([ExtResource("2_gn8rs"), ExtResource("3_oltar"), ExtResource("4_nglkp")])
