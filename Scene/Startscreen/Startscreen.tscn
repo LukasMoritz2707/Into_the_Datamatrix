@@ -36,6 +36,7 @@ offset_left = 320.0
 offset_top = 240.0
 offset_right = 827.0
 offset_bottom = 609.0
+theme_override_constants/separation = 10
 
 [node name="StartGameButton" type="Button" parent="StartscreenControl/StartscreenVContainer" unique_id=1488679828]
 layout_mode = 2
@@ -89,6 +90,13 @@ anchor_bottom = 1.0
 offset_top = -31.0
 grow_horizontal = 2
 grow_vertical = 0
+theme_override_constants/separation = 10
+
+[node name="PopupJoinGameErrorLabel" type="Label" parent="StartscreenControl/JoinGamePopup/PopupVBoxContainer" unique_id=594995428]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9999532, 0.4160209, 0.43092188, 1)
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
 
 [node name="PopupGameJoinGameButton" type="Button" parent="StartscreenControl/JoinGamePopup/PopupVBoxContainer" unique_id=1383730384]
 layout_mode = 2
@@ -109,6 +117,8 @@ offset_right = 150.0
 offset_bottom = 37.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
 columns = 2
 
 [node name="PopupPortLabel" type="Label" parent="StartscreenControl/JoinGamePopup/PopupGridContainer" unique_id=1402892936]
@@ -125,7 +135,7 @@ scroll_fit_content_height = true
 
 [node name="PopupGameCodeLabel" type="Label" parent="StartscreenControl/JoinGamePopup/PopupGridContainer" unique_id=3784193]
 layout_mode = 2
-text = "Game Code:"
+text = "Spielcode:"
 horizontal_alignment = 1
 
 [node name="PopupGameCodeTextEdit" type="TextEdit" parent="StartscreenControl/JoinGamePopup/PopupGridContainer" unique_id=414844728]
@@ -179,6 +189,7 @@ offset_right = 115.0
 offset_bottom = 29.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 8
 
 [node name="PopupPlayersJointLabel" type="Label" parent="StartscreenControl/StartGamePopup/PopupVBoxContainer" unique_id=1034030922]
 layout_mode = 2
@@ -234,6 +245,13 @@ anchor_bottom = 1.0
 offset_top = -31.0
 grow_horizontal = 2
 grow_vertical = 0
+theme_override_constants/separation = 8
+
+[node name="PopupStartServerErrorLabel" type="Label" parent="StartscreenControl/StartServerPopup/PopupVBoxContainer" unique_id=1095858090]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9999532, 0.4160209, 0.43092188, 1)
+theme_override_font_sizes/font_size = 19
+horizontal_alignment = 1
 
 [node name="PopupStartServerButton" type="Button" parent="StartscreenControl/StartServerPopup/PopupVBoxContainer" unique_id=1290687]
 layout_mode = 2
@@ -252,6 +270,8 @@ offset_right = 246.0
 offset_bottom = 105.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
 columns = 2
 
 [node name="PopupGameCodeLabel" type="Label" parent="StartscreenControl/StartServerPopup/PopupGridController" unique_id=1044979444]
@@ -311,36 +331,6 @@ grow_horizontal = 0
 theme_override_font_sizes/font_size = 20
 text = "X"
 
-[node name="ConnectionRefusedPopup" type="Popup" parent="StartscreenControl" unique_id=1299899830]
-oversampling_override = 1.0
-initial_position = 2
-size = Vector2i(600, 300)
-
-[node name="ConnectionRefusedVBoxContainer" type="VBoxContainer" parent="StartscreenControl/ConnectionRefusedPopup" unique_id=1771612923]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -245.5
-offset_top = -35.5
-offset_right = 245.5
-offset_bottom = 35.5
-grow_horizontal = 2
-grow_vertical = 2
-alignment = 1
-
-[node name="ConnectionRefusedLabel" type="Label" parent="StartscreenControl/ConnectionRefusedPopup/ConnectionRefusedVBoxContainer" unique_id=1204179216]
-layout_mode = 2
-offset_transform_position = Vector2(0, 100)
-theme_override_font_sizes/font_size = 26
-text = "Verbindung mit Server fehlgeschlagen! "
-horizontal_alignment = 1
-
-[node name="ConnectionRefusedButton" type="Button" parent="StartscreenControl/ConnectionRefusedPopup/ConnectionRefusedVBoxContainer" unique_id=566629105]
-layout_mode = 2
-text = "Zurück"
-
 [node name="ConnectionSuccesfullPanel" type="Panel" parent="StartscreenControl" unique_id=23610158]
 visible = false
 layout_mode = 1
@@ -372,17 +362,79 @@ grow_vertical = 2
 theme_override_font_sizes/font_size = 27
 text = "Verbindung erfolgreich hergestellt. Warten auf Host..."
 
-[connection signal="pressed" from="StartscreenControl/StartscreenVContainer/StartGameButton" to="." method="_on_start_game_button_pressed"]
+[node name="ExitGameConfirmationPanel" type="Panel" parent="StartscreenControl" unique_id=359693661]
+visible = false
+custom_minimum_size = Vector2(600, 300)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -150.0
+offset_right = 300.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="StartscreenControl/ExitGameConfirmationPanel" unique_id=1946904852]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2592937, 0.2592937, 0.2592937, 1)
+
+[node name="HelperVBoxContainer" type="VBoxContainer" parent="StartscreenControl/ExitGameConfirmationPanel/ColorRect" unique_id=1829656589]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="LabelVBoxContainer" type="VBoxContainer" parent="StartscreenControl/ExitGameConfirmationPanel/ColorRect/HelperVBoxContainer" unique_id=1978611278]
+layout_mode = 2
+
+[node name="ExitGameLabel" type="Label" parent="StartscreenControl/ExitGameConfirmationPanel/ColorRect/HelperVBoxContainer/LabelVBoxContainer" unique_id=436382359]
+layout_mode = 2
+text = "Spiel beenden?"
+horizontal_alignment = 1
+
+[node name="ButtonHBoxContainer" type="HBoxContainer" parent="StartscreenControl/ExitGameConfirmationPanel/ColorRect/HelperVBoxContainer" unique_id=1386960241]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="ExitGameConfirmationButton" type="Button" parent="StartscreenControl/ExitGameConfirmationPanel/ColorRect/HelperVBoxContainer/ButtonHBoxContainer" unique_id=1380078939]
+custom_minimum_size = Vector2(150, 20)
+layout_mode = 2
+text = "Ja"
+
+[node name="ExitGameNoConfirmationButton" type="Button" parent="StartscreenControl/ExitGameConfirmationPanel/ColorRect/HelperVBoxContainer/ButtonHBoxContainer" unique_id=1102399403]
+custom_minimum_size = Vector2(150, 20)
+layout_mode = 2
+text = "Nein"
+
 [connection signal="pressed" from="StartscreenControl/StartscreenVContainer/StartGameButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartscreenVContainer/StartGameButton" to="." method="_on_start_game_button_pressed"]
 [connection signal="pressed" from="StartscreenControl/StartscreenVContainer/JoinButton" to="." method="_on_join_button_pressed"]
-[connection signal="pressed" from="StartscreenControl/StartscreenVContainer/TutorialButton" to="." method="_on_tutorial_button_pressed"]
 [connection signal="pressed" from="StartscreenControl/StartscreenVContainer/TutorialButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/StartscreenVContainer/TutorialButton" to="." method="_on_tutorial_button_pressed"]
 [connection signal="pressed" from="StartscreenControl/StartscreenVContainer/QuitButton" to="." method="_on_quit_button_pressed"]
 [connection signal="pressed" from="StartscreenControl/JoinGamePopup/PopupVBoxContainer/PopupGameJoinGameButton" to="." method="_on_popup_game_join_game_button_pressed"]
-[connection signal="pressed" from="StartscreenControl/JoinGamePopup/JoinGameExitButton" to="." method="_on_join_game_exit_button_pressed"]
 [connection signal="pressed" from="StartscreenControl/JoinGamePopup/JoinGameExitButton" to="." method="_on_popup_exit_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/JoinGamePopup/JoinGameExitButton" to="." method="_on_join_game_exit_button_pressed"]
 [connection signal="pressed" from="StartscreenControl/StartGamePopup/PopupVBoxContainer/PopupStartGameButton" to="." method="_on_popup_start_game_button_pressed"]
 [connection signal="pressed" from="StartscreenControl/StartGamePopup/StartGameExitButton" to="." method="_on_start_game_exit_button_pressed"]
 [connection signal="pressed" from="StartscreenControl/StartServerPopup/PopupVBoxContainer/PopupStartServerButton" to="." method="_on_popup_start_server_button_pressed"]
 [connection signal="pressed" from="StartscreenControl/StartServerPopup/StartServerExitButton" to="." method="_on_start_server_exit_button_pressed"]
-[connection signal="pressed" from="StartscreenControl/ConnectionRefusedPopup/ConnectionRefusedVBoxContainer/ConnectionRefusedButton" to="." method="_on_connection_refused_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/ExitGameConfirmationPanel/ColorRect/HelperVBoxContainer/ButtonHBoxContainer/ExitGameConfirmationButton" to="." method="_on_exit_game_confirmation_button_pressed"]
+[connection signal="pressed" from="StartscreenControl/ExitGameConfirmationPanel/ColorRect/HelperVBoxContainer/ButtonHBoxContainer/ExitGameNoConfirmationButton" to="." method="_on_exit_game_no_confirmation_button_pressed"]
